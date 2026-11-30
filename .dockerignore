@@ -1,0 +1,7 @@
+.git
+.idea
+.aiforopenide
+target
+out
+*.iml
+README.md

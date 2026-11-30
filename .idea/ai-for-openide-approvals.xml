@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AiForOpenIdeSavedApprovals">
+    <approvals>
+      <approval>
+        <option name="action" value="edit" />
+        <option name="resource" value="Delete `C:\Users\alexa\OpenideProjects\untitled\src\Main.java`" />
+      </approval>
+      <approval>
+        <option name="action" value="execute" />
+        <option name="resource" value="`docker --version &amp;&amp; docker compose version`" />
+      </approval>
+      <approval>
+        <option name="action" value="execute" />
+        <option name="resource" value="`java -version; mvn -version`" />
+      </approval>
+    </approvals>
+  </component>
+</project>
